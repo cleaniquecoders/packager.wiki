@@ -10,7 +10,7 @@ composer global require cleaniquecoders/packager
 
 ## Usage
 
-Please refer to [Wiki](https://github.com/cleaniquecoders/packager/wiki)
+Please refer to [Wiki - Usage](https://github.com/cleaniquecoders/packager/wiki/Usage)
 
 ## Contributing
 
