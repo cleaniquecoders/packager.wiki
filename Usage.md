@@ -34,7 +34,7 @@ Then, you can hook your package to the Laravel by running following command
 
 ```
 $ cd /path/to/laravel/application
-$ packager hook "path/to/local/package"
+$ packager hook "lorem ipsum" "path/to/local/package"
 $ composer require cleanique-coders/lorem-ipsum
 ```
 
